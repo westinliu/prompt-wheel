@@ -469,7 +469,10 @@ function drawNode(ring, node, a0, a1) {
 
   const mid = (a0 + a1) / 2;
   const midR = (ring.r0 + ring.r1) / 2;
-  const arc = 2 * Math.PI * midR * (span / 360) * 0.78;
+  // 文字限制在本扇区在中半径处的弧宽内，并居中放置，
+  // 否则左半边的字会从扇区中心往右排、压到隔壁扇区
+  const arc = 2 * Math.PI * midR * (span / 360) * 0.86;
+  const maxW = Math.max(30, Math.min(arc, 132));
   const size = Math.max(10.5, Math.min(13, Math.round(G.W * 0.0225 + 1))) - (isGroup ? 0.5 : 0);
 
   const lab = document.createElementNS(svgNS, 'g');
@@ -478,10 +481,12 @@ function drawNode(ring, node, a0, a1) {
   const [tx, ty] = polar(midR, mid);
   text.setAttribute('x', round(tx));
   text.setAttribute('y', round(ty));
+  text.setAttribute('text-anchor', 'middle');
+  text.setAttribute('dominant-baseline', 'middle');
   text.setAttribute('font-size', String(size));
   text.setAttribute('font-weight', isGroup && active ? '600' : '400');
   text.setAttribute('fill', isGroup ? (active ? '#ffffff' : 'rgba(255,255,255,0.82)') : 'rgba(240,243,250,0.95)');
-  text.textContent = fit(String(node.title || node.name || ''), Math.max(36, Math.min(arc, 104)), size);
+  text.textContent = fit(String(node.title || node.name || ''), maxW, size);
   lab.appendChild(text);
   g.appendChild(lab);
 

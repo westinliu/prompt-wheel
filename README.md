@@ -1,6 +1,10 @@
 # 提示词轮盘 PromptWheel
 
-[GitHub](https://github.com/westinliu/prompt-wheel) · [Gitee](https://gitee.com/lszwangchending/prompt-wheel)
+[GitHub](https://github.com/westinliu/prompt-wheel) · [Gitee](https://gitee.com/lszwangchending/prompt-wheel) · [下载](https://github.com/westinliu/prompt-wheel/releases)
+
+![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-6b7fd7)
+
+![提示词轮盘](docs/screenshot.png)
 
 一个常驻 Windows 的半透明提示词速填轮盘：按一次快捷键，鼠标位置弹出轮盘，点一下就把预设的提示词粘到刚才那个窗口里。
 
