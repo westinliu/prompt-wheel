@@ -1,6 +1,6 @@
 # 第三方组件许可
 
-本项目（提示词轮盘 PromptWheel）自身以 PolyForm Noncommercial License 1.0.0 授权。
+本项目（提示词轮盘 PromptWheel）自身以 GNU General Public License v3.0 授权。
 构建时使用的下列第三方组件各自遵循其原有许可证，不受本项目许可证影响。
 
 共 532 个组件，按名称排序。

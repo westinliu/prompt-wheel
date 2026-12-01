@@ -2,7 +2,7 @@
 
 [GitHub](https://github.com/westinliu/prompt-wheel) · [Gitee](https://gitee.com/lszwangchending/prompt-wheel) · [下载](https://github.com/westinliu/prompt-wheel/releases)
 
-![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-6b7fd7)
+![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-blue)
 
 ![提示词轮盘](docs/screenshot.png)
 
@@ -56,17 +56,18 @@ npm run tauri build
 
 ## 许可证
 
-本项目采用 **PolyForm Noncommercial License 1.0.0**（源码可见，但不是 OSI 定义的开源软件）。
+本项目采用 **GNU General Public License v3.0**（GPL-3.0）。
+
+Copyright (C) 2026 硕子
 
 简单说：
 
-- ✅ 个人学习、研究、业余项目、自己的日常工作流：免费
-- ✅ 慈善机构、学校、公共研究机构、政府部门等非营利组织：免费
-- ✅ 可以改、可以分享给别人（保留许可证全文和版权声明）
-- ❌ 任何商业用途都需要单独的书面授权，包括**在公司里用它干活、给客户交付、打包进收费产品、做成付费服务**
-- ❌ 不能转授权、不能拿去做闭源商业产品
+- ✅ 可以自由使用、修改、分发，商用也可以
+- ✅ 分发时必须附上完整源码，并且衍生作品同样以 GPL-3.0 授权
+- ❌ 不能把改过的版本做成闭源产品发布（这正是选 GPL 的原因）
+- ❌ 不能给下游附加额外限制，也不能转成更宽松的协议
 
-需要商业授权，或想提需求、定制，请联系：**westinliu@users.noreply.github.com**
+如果你要把它集成进闭源产品，唯一的办法是联系作者单独取得授权。
 
 完整条款见 [LICENSE](LICENSE)，以英文原文为准。
 

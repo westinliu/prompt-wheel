@@ -3,6 +3,8 @@ name = "prompt-wheel"
 version = "0.1.0"
 description = "半透明提示词轮盘"
 authors = ["shuozi"]
+license = "GPL-3.0-only"
+repository = "https://github.com/westinliu/prompt-wheel"
 edition = "2021"
 rust-version = "1.77"
 
