@@ -1,5 +1,7 @@
 # 提示词轮盘 PromptWheel
 
+[GitHub](https://github.com/westinliu/prompt-wheel) · [Gitee](https://gitee.com/lszwangchending/prompt-wheel)
+
 一个常驻 Windows 的半透明提示词速填轮盘：按一次快捷键，鼠标位置弹出轮盘，点一下就把预设的提示词粘到刚才那个窗口里。
 
 做这个是为了少来回切窗口、少重复粘贴常驻的那几句话。
