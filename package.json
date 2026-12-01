@@ -1,0 +1,14 @@
+{
+  "name": "prompt-wheel",
+  "private": true,
+  "version": "0.1.0",
+  "description": "半透明提示词轮盘（Tauri）",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "tauri": "tauri"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.12.6"
+  }
+}
